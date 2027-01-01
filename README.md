@@ -14,6 +14,7 @@ identify potential plant diseases
 </div>
 
 <div align="center">
+    
 ##
 
 <img src="docs/home_screen.png" width="24%">
