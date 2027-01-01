@@ -14,7 +14,6 @@ identify potential plant diseases
 </div>
 
 <div align="center">
-
 ##
 
 <img src="docs/home_screen.png" width="24%">
@@ -126,7 +125,7 @@ app/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/PlantSnap.git
+git clone https://github.com/PhongLe7de/PlantSnap.git
 cd PlantSnap
 ```
 
@@ -171,7 +170,7 @@ device.
 
 Tests are also run automatically on every push to 'main' via GitHub Actions. The CI pipeline runs
 lint,
-build the depub APK, and executes instrumented tests on an API 35 emulator
+build the debug APK, and executes instrumented tests on an API 35 emulator
 
 ---
 
@@ -193,6 +192,22 @@ Maps            Google Maps Compose 8.3.0
 Build           Gradle 9.2.1 + AGP 9.0.1
 CI              GitHub Actions
 ```
+
+---
+
+## My contributions
+
+- Initial project architecture and Gradle dependencies
+- Bottom navigation and sealed UI state
+- Home and camera navigation
+- Image preview and photo organ mapping
+- Gallery picker
+- Identification screen and PlantNet API wiring
+- Identification ViewModel tests
+- Plant detail screen with Gemini-generated data
+- Plant of the Day
+- Gemini image URL validation
+- My Garden, specimen and recent additions, swipe-to-delete, and saved-plant detail
 
 ---
 
